@@ -1,0 +1,63 @@
+{
+  "palavras": {
+    "cachorro": { "traducao": "dog", "pronuncia": "dóg" },
+    "gato": { "traducao": "cat", "pronuncia": "két" },
+    "carro": { "traducao": "car", "pronuncia": "kár" },
+    "house": { "traducao": "casa", "pronuncia": "rraus" },
+    "feliz": { "traducao": "happy", "pronuncia": "répi" },
+    "era": { "traducao": "was", "pronuncia": "uós" },
+    "comer": { "traducao": "eat", "pronuncia": "iit" },
+    "quarto": { "traducao": "room", "pronuncia": "ruum" },
+    "amigo": { "traducao": "friend", "pronuncia": "frend" },
+    "ouvir": { "traducao": "hear", "pronuncia": "rrir" },
+    "certo": { "traducao": "sure", "pronuncia": "chôr" },
+    "livro": { "traducao": "book", "pronuncia": "búk" },
+    "mesa": { "traducao": "table", "pronuncia": "têibl" },
+    "janela": { "traducao": "window", "pronuncia": "uíndou" },
+    "porta": { "traducao": "door", "pronuncia": "dór" },
+    "escola": { "traducao": "school", "pronuncia": "skúul" },
+    "trabalho": { "traducao": "work", "pronuncia": "uórk" },
+    "cidade": { "traducao": "city", "pronuncia": "síti" },
+    "país": { "traducao": "country", "pronuncia": "cântri" },
+    "família": { "traducao": "family", "pronuncia": "fémiu" }
+  },
+  "frases": {
+    "eu estava muito feliz": {
+      "traducao": "i was very happy",
+      "pronuncia": "ái uóz véri répi"
+    },
+    "i was very happy": {
+      "traducao": "eu estava muito feliz",
+      "pronuncia": ""
+    },
+    "ela está na escola": {
+      "traducao": "she is at school",
+      "pronuncia": "xi is ét skúul"
+    },
+    "she is at school": {
+      "traducao": "ela está na escola",
+      "pronuncia": ""
+    },
+    "nós comemos no restaurante": {
+      "traducao": "we eat at the restaurant",
+      "pronuncia": "uí iit ét dhi réstaurant"
+    },
+    "we eat at the restaurant": {
+      "traducao": "nós comemos no restaurante",
+      "pronuncia": ""
+    },
+    "meu amigo está aqui": {
+      "traducao": "my friend is here",
+      "pronuncia": "mái frend is ríer"
+    },
+    "my friend is here": { "traducao": "meu amigo está aqui", "pronuncia": "" },
+    "o cachorro está na casa": {
+      "traducao": "the dog is in the house",
+      "pronuncia": "dhí dóg is in dhi ráus"
+    },
+    "the dog is in the house": {
+      "traducao": "o cachorro está na casa",
+      "pronuncia": ""
+    }
+  }
+}
