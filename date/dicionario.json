@@ -19,9 +19,230 @@
     "trabalho": { "traducao": "work", "pronuncia": "uórk" },
     "cidade": { "traducao": "city", "pronuncia": "síti" },
     "país": { "traducao": "country", "pronuncia": "cântri" },
-    "família": { "traducao": "family", "pronuncia": "fémiu" }
+    "família": { "traducao": "family", "pronuncia": "fémiu" },
+    "casa": { "traducao": "house", "pronuncia": "rraus" },
+    "telefone": { "traducao": "phone", "pronuncia": "fône" },
+    "número": { "traducao": "number", "pronuncia": "nâmber" },
+    "endereço": { "traducao": "address", "pronuncia": "édress" },
+    "idade": { "traducao": "age", "pronuncia": "éidj" },
+    "nome": { "traducao": "name", "pronuncia": "néim" },
+    "tempo": { "traducao": "time", "pronuncia": "táim" },
+    "dia": { "traducao": "day", "pronuncia": "déi" },
+    "hoje": { "traducao": "today", "pronuncia": "tudéi" },
+    "ontem": { "traducao": "yesterday", "pronuncia": "iésterdei" },
+    "amanhã": { "traducao": "tomorrow", "pronuncia": "tumórou" },
+    "bom": { "traducao": "good", "pronuncia": "gúd" },
+    "ruim": { "traducao": "bad", "pronuncia": "béd" },
+    "grande": { "traducao": "big", "pronuncia": "bíg" },
+    "pequeno": { "traducao": "small", "pronuncia": "smól" },
+    "novo": { "traducao": "new", "pronuncia": "niú" },
+    "velho": { "traducao": "old", "pronuncia": "óuld" },
+    "rápido": { "traducao": "fast", "pronuncia": "fást" },
+    "devagar": { "traducao": "slow", "pronuncia": "slóu" },
+    "quente": { "traducao": "hot", "pronuncia": "hót" },
+    "frio": { "traducao": "cold", "pronuncia": "kóuld" },
+    "fácil": { "traducao": "easy", "pronuncia": "ízi" },
+    "difícil": { "traducao": "difficult", "pronuncia": "difícout" },
+    "importante": { "traducao": "important", "pronuncia": "impórtent" },
+    "interessante": { "traducao": "interesting", "pronuncia": "íntristing" },
+    "bonito": { "traducao": "beautiful", "pronuncia": "biúriful" },
+    "muito": { "traducao": "very", "pronuncia": "véri" },
+    "trabalhar": { "traducao": "work", "pronuncia": "uórk" },
+    "estudar": { "traducao": "study", "pronuncia": "stâdi" },
+    "jogar": { "traducao": "play", "pronuncia": "plêi" },
+    "ler": { "traducao": "read", "pronuncia": "ríid" },
+    "escrever": { "traducao": "write", "pronuncia": "ráit" },
+    "abrir": { "traducao": "open", "pronuncia": "óupen" },
+    "fechar": { "traducao": "close", "pronuncia": "clóus" },
+    "andar": { "traducao": "walk", "pronuncia": "uólk" },
+    "correr": { "traducao": "run", "pronuncia": "rán" },
+    "nadar": { "traducao": "swim", "pronuncia": "suím" },
+    "voar": { "traducao": "fly", "pronuncia": "flái" },
+    "ver": { "traducao": "see", "pronuncia": "síi" },
+
+    "falar": { "traducao": "speak", "pronuncia": "spíik" },
+    "dizer": { "traducao": "say", "pronuncia": "séi" },
+    "perguntar": { "traducao": "ask", "pronuncia": "ásk" },
+    "responder": { "traducao": "answer", "pronuncia": "énser" },
+    "saber": { "traducao": "know", "pronuncia": "nóu" },
+    "entender": { "traducao": "understand", "pronuncia": "ândersténd" },
+    "gostar": { "traducao": "like", "pronuncia": "láik" },
+    "amar": { "traducao": "love", "pronuncia": "lâv" },
+    "odiar": { "traducao": "hate", "pronuncia": "rréit" },
+    "precisar": { "traducao": "need", "pronuncia": "níid" },
+    "quero": { "traducao": "want", "pronuncia": "uónt" },
+    "ter": { "traducao": "have", "pronuncia": "rév" },
+    "ser/estar": { "traducao": "be", "pronuncia": "bí" },
+    "ir": { "traducao": "go", "pronuncia": "gou" },
+    "fazer": { "traducao": "do", "pronuncia": "dú" },
+    "tornar-se": { "traducao": "become", "pronuncia": "bikâm" },
+    "poder": { "traducao": "can", "pronuncia": "káin" },
+    "dever": { "traducao": "should", "pronuncia": "xúd" },
+    "futuro": { "traducao": "future", "pronuncia": "fíutcher" },
+    "passado": { "traducao": "past", "pronuncia": "pást" },
+    "presente": { "traducao": "present", "pronuncia": "prézent" },
+    "viajar": { "traducao": "travel", "pronuncia": "trável" },
+    "comprar": { "traducao": "buy", "pronuncia": "bái" },
+    "vender": { "traducao": "sell", "pronuncia": "sél" },
+    "pagar": { "traducao": "pay", "pronuncia": "pêi" },
+    "ajudar": { "traducao": "help", "pronuncia": "rélp" },
+    "trazer": { "traducao": "bring", "pronuncia": "bríng" },
+    "levar": { "traducao": "take", "pronuncia": "têik" },
+    "mostrar": { "traducao": "show", "pronuncia": "xôu" },
+    "encontrar": { "traducao": "find", "pronuncia": "ráind" },
+    "pensar": { "traducao": "think", "pronuncia": "színk" },
+    "criar": { "traducao": "create", "pronuncia": "criéit" },
+    "usar": { "traducao": "use", "pronuncia": "iúz" },
+    "jogar (esporte)": { "traducao": "game", "pronuncia": "guêim" },
+    "música": { "traducao": "music", "pronuncia": "miúzik" },
+    "filme": { "traducao": "movie", "pronuncia": "múvi" },
+    "foto": { "traducao": "photo", "pronuncia": "fóutou" },
+    "vídeo": { "traducao": "video", "pronuncia": "vídiou" },
+    "computador": { "traducao": "computer", "pronuncia": "compiúter" },
+
+    "internet": { "traducao": "internet", "pronuncia": "ínternét" },
+    "rede social": { "traducao": "social media", "pronuncia": "sóuxal mídia" },
+    "peixe": { "traducao": "fish", "pronuncia": "físh" },
+    "pássaro": { "traducao": "bird", "pronuncia": "báãrd" },
+    "árvore": { "traducao": "tree", "pronuncia": "tríi" },
+    "flor": { "traducao": "flower", "pronuncia": "fláuer" },
+    "céu": { "traducao": "sky", "pronuncia": "skáii" },
+    "mar": { "traducao": "sea", "pronuncia": "síi" },
+    "rio": { "traducao": "river", "pronuncia": "ríver" },
+    "montanha": { "traducao": "mountain", "pronuncia": "máuntin" },
+    "sol": { "traducao": "sun", "pronuncia": "sân" },
+    "lua": { "traducao": "moon", "pronuncia": "mún" },
+    "estrela": { "traducao": "star", "pronuncia": "stár" },
+    "chuva": { "traducao": "rain", "pronuncia": "réin" },
+    "neve": { "traducao": "snow", "pronuncia": "snóu" },
+    "vento": { "traducao": "wind", "pronuncia": "uínd" },
+    "fogo": { "traducao": "fire", "pronuncia": "fáier" },
+    "terra": { "traducao": "earth", "pronuncia": "érth" },
+    "ar": { "traducao": "air", "pronuncia": "ér" },
+    "água": { "traducao": "water", "pronuncia": "uóter" },
+    "comida": { "traducao": "food", "pronuncia": "fúd" },
+    "bebida": { "traducao": "drink", "pronuncia": "drínk" },
+    "fruta": { "traducao": "fruit", "pronuncia": "fruíit" },
+    "legume": { "traducao": "vegetable", "pronuncia": "védjitâbl" },
+    "carne": { "traducao": "meat", "pronuncia": "míit" },
+    "pão": { "traducao": "bread", "pronuncia": "bréd" },
+    "leite": { "traducao": "milk", "pronuncia": "mílk" },
+    "ovo": { "traducao": "egg", "pronuncia": "égg" },
+    "açúcar": { "traducao": "sugar", "pronuncia": "shúgar" },
+    "sal": { "traducao": "salt", "pronuncia": "sólt" },
+    "pimenta": { "traducao": "pepper", "pronuncia": "péper" },
+    "óleo": { "traducao": "oil", "pronuncia": "óil" },
+    "vinho": { "traducao": "wine", "pronuncia": "uáin" },
+    "cerveja": { "traducao": "beer", "pronuncia": "bíer" },
+    "suco": { "traducao": "juice", "pronuncia": "djús" },
+    "café": { "traducao": "coffee", "pronuncia": "kófi" },
+    "chá": { "traducao": "tea", "pronuncia": "tíi" },
+    "aula": { "traducao": "class", "pronuncia": "cláss" },
+    "professor": { "traducao": "teacher", "pronuncia": "títcher" },
+    "aluno": { "traducao": "student", "pronuncia": "stúdent" },
+
+    "caderno": { "traducao": "notebook", "pronuncia": "nóutbuk" },
+    "caneta": { "traducao": "pen", "pronuncia": "pén" },
+    "lápis": { "traducao": "pencil", "pronuncia": "péncil" },
+
+    "cadeira": { "traducao": "chair", "pronuncia": "tchéir" },
+    "borracha": { "traducao": "eraser", "pronuncia": "iréser" },
+    "mochila": { "traducao": "backpack", "pronuncia": "bákpék" },
+    "pais": { "traducao": "country", "pronuncia": "kóuntri" },
+
+    "estado": { "traducao": "state", "pronuncia": "stéit" },
+    "rua": { "traducao": "street", "pronuncia": "strít" },
+    "avenida": { "traducao": "avenue", "pronuncia": "ávêniu" },
+    "praça": { "traducao": "square", "pronuncia": "skwér" },
+    "parque": { "traducao": "park", "pronuncia": "párk" },
+    "praia": { "traducao": "beach", "pronuncia": "bíitch" },
+    "restaurante": { "traducao": "restaurant", "pronuncia": "réstaurant" },
+    "loja": { "traducao": "store", "pronuncia": "stór" },
+    "supermercado": { "traducao": "supermarket", "pronuncia": "súpermárket" },
+    "hospital": { "traducao": "hospital", "pronuncia": "róspitâl" },
+    "farmácia": { "traducao": "pharmacy", "pronuncia": "fármacy" },
+    "igreja": { "traducao": "church", "pronuncia": "tchérrch" },
+    "templo": { "traducao": "temple", "pronuncia": "témpel" },
+    "museu": { "traducao": "museum", "pronuncia": "miúzium" },
+    "cinema": { "traducao": "cinema", "pronuncia": "sínema" },
+    "teatro": { "traducao": "theater", "pronuncia": "dhíéter" },
+    "biblioteca": { "traducao": "library", "pronuncia": "láibréri" },
+    "hotel": { "traducao": "hotel", "pronuncia": "rrotél" },
+    "aeroporto": { "traducao": "airport", "pronuncia": "érport" },
+    "estação": { "traducao": "station", "pronuncia": "stéishen" },
+    "ônibus": { "traducao": "bus", "pronuncia": "bãs" },
+    "trem": { "traducao": "train", "pronuncia": "tréin" },
+    "avião": { "traducao": "plane", "pronuncia": "plêin" },
+    "navio": { "traducao": "ship", "pronuncia": "xíp" },
+    "bicicleta": { "traducao": "bicycle", "pronuncia": "báisicl" },
+    "moto": { "traducao": "motorcycle", "pronuncia": "mótorsáicl" },
+    "caminhão": { "traducao": "truck", "pronuncia": "trãk" },
+    "shopping": { "traducao": "compras", "pronuncia": "xóping" },
+    "mercado": { "traducao": "market", "pronuncia": "márket" },
+    "calçado": { "traducao": "shoe", "pronuncia": "xúu" },
+    "roupa": { "traducao": "clothes", "pronuncia": "clóudz" },
+    "relógio": { "traducao": "watch", "pronuncia": "uótch" },
+    "jóia": { "traducao": "jewel", "pronuncia": "djúel" },
+    "dinheiro": { "traducao": "money", "pronuncia": "mâni" },
+    "cartão": { "traducao": "card", "pronuncia": "kárd" },
+    "chave": { "traducao": "key", "pronuncia": "quíi" },
+    "óculos": { "traducao": "glasses", "pronuncia": "gléssis" },
+    "chapéu": { "traducao": "hat", "pronuncia": "rát" },
+    "cinto": { "traducao": "belt", "pronuncia": "bélt" },
+    "bolsa": { "traducao": "bag", "pronuncia": "bág" },
+    "carteira": { "traducao": "wallet", "pronuncia": "uólet" },
+    "telefone celular": { "traducao": "cell phone", "pronuncia": "sél fône" },
+    "computador portátil": { "traducao": "laptop", "pronuncia": "láptop" }
   },
   "frases": {
+    "eu sou um estudante": {
+      "traducao": "i am a student",
+      "pronuncia": "ái ém é stúdent"
+    },
+    "i am a student": {
+      "traducao": "eu sou um estudante",
+      "pronuncia": ""
+    },
+    "eu sou um homem": {
+      "traducao": "i am a man",
+      "pronuncia": "ái ém é mán"
+    },
+    "i am a man": {
+      "traducao": "eu sou um homem",
+      "pronuncia": ""
+    },
+    "eu sou uma mulher": {
+      "traducao": "i am a woman",
+      "pronuncia": "ái ém é wúm"
+    },
+    "i am a woman": {
+      "traducao": "eu sou uma mulher",
+      "pronuncia": ""
+    },
+    "eu vou para a escola": {
+      "traducao": "i go to school",
+      "pronuncia": "ái gou tchu skúul"
+    },
+    "i go to school": {
+      "traducao": "eu vou para a escola",
+      "pronuncia": ""
+    },
+    "eu vou para casa": {
+      "traducao": "i go home",
+      "pronuncia": "ái gou róum"
+    },
+    "i go home": {
+      "traducao": "eu vou para casa",
+      "pronuncia": ""
+    },
+    "onde você mora": {
+      "traducao": "where do you live",
+      "pronuncia": "uér dú iú lív"
+    },
+    "where do you live": {
+      "traducao": "onde você mora",
+      "pronuncia": ""
+    },
     "eu estava muito feliz": {
       "traducao": "i was very happy",
       "pronuncia": "ái uóz véri répi"
@@ -51,12 +272,126 @@
       "pronuncia": "mái frend is ríer"
     },
     "my friend is here": { "traducao": "meu amigo está aqui", "pronuncia": "" },
+    "eu ouvi o cachorro": {
+      "traducao": "i hear the dog",
+      "pronuncia": "ái rrir dhi dóg"
+    },
+    "i hear the dog": { "traducao": "eu ouvi o cachorro", "pronuncia": "" },
+    "você tem certeza": {
+      "traducao": "are you sure",
+      "pronuncia": "ár iú chôr"
+    },
+    "are you sure": { "traducao": "você tem certeza", "pronuncia": "" },
+    "o gato está no carro": {
+      "traducao": "the cat is in the car",
+      "pronuncia": "dhí két is in dhi kár"
+    },
+    "the cat is in the car": {
+      "traducao": "o gato está no carro",
+      "pronuncia": ""
+    },
+
+    "qual é seu nome": {
+      "traducao": "what is your name",
+      "pronuncia": "uót is iór néim"
+    },
+
+    "quantos anos você tem": {
+      "traducao": "how old are you",
+      "pronuncia": "ráu óuld ár iú"
+    },
+    "how old are you": {
+      "traducao": "quantos anos você tem",
+      "pronuncia": ""
+    },
+    "como você está": {
+      "traducao": "how are you",
+      "pronuncia": "ráu ár iú"
+    },
+    "how are you": {
+      "traducao": "como você está",
+      "pronuncia": ""
+    },
+    "que horas são": {
+      "traducao": "what time is it",
+      "pronuncia": "uót táim is ít"
+    },
+    "what time is it": {
+      "traducao": "que horas são",
+      "pronuncia": ""
+    },
+    "que dia é hoje": {
+      "traducao": "what day is today",
+      "pronuncia": "uót déi is tudéi"
+    },
+    "what day is today": {
+      "traducao": "que dia é hoje",
+      "pronuncia": ""
+    },
+    "qual é o seu telefone": {
+      "traducao": "what is your phone number",
+      "pronuncia": "uót is iór fóin number"
+    },
+    "what is your phone number": {
+      "traducao": "qual é o seu telefone",
+      "pronuncia": ""
+    },
+    "qual é o seu endereço": {
+      "traducao": "what is your address",
+      "pronuncia": "uót is ióress"
+    },
+    "what is your address": {
+      "traducao": "qual é o seu endereço",
+      "pronuncia": ""
+    },
+    "qual é a sua idade": {
+      "traducao": "what is your age",
+      "pronuncia": "uót is iór éidj"
+    },
+    "what is your age": {
+      "traducao": "qual é a sua idade",
+      "pronuncia": ""
+    },
+    "qual é o seu nome": {
+      "traducao": "what is your name",
+      "pronuncia": "uót is iórneim"
+    },
+    "what is your name": {
+      "traducao": "qual é o seu nome",
+      "pronuncia": ""
+    },
     "o cachorro está na casa": {
       "traducao": "the dog is in the house",
       "pronuncia": "dhí dóg is in dhi ráus"
     },
     "the dog is in the house": {
       "traducao": "o cachorro está na casa",
+      "pronuncia": ""
+    },
+    "eu leio um livro": {
+      "traducao": "i read a book",
+      "pronuncia": "ái ríid é búk"
+    },
+    "i read a book": { "traducao": "eu leio um livro", "pronuncia": "" },
+    "ela abre a janela": {
+      "traducao": "she opens the window",
+      "pronuncia": "xi óupens dhi uíndou"
+    },
+    "she opens the window": {
+      "traducao": "ela abre a janela",
+      "pronuncia": ""
+    },
+    "ele fecha a porta": {
+      "traducao": "he closes the door",
+      "pronuncia": "ri clóusis dhi dór"
+    },
+    "he closes the door": { "traducao": "ele fecha a porta", "pronuncia": "" },
+    "nós trabalhamos na cidade": {
+      "traducao": "we work in the city",
+      "pronuncia": "uí uórk in dhi síti"
+    },
+    "we work in the city": {
+      "traducao": "nós trabalhamos na cidade",
       "pronuncia": ""
     }
   }
